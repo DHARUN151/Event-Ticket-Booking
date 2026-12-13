@@ -459,26 +459,6 @@ cd frontend
 npm test
 ```
 
----
-
-## 📸 Screenshots
-
-Add application screenshots to `docs/screenshots/` and display them below.
-
-| Login Page             | Events Dashboard        |
-| ---------------------- | ----------------------- |
-| `Add login screenshot` | `Add events screenshot` |
-
-| Booking Modal            | My Bookings               |
-| ------------------------ | ------------------------- |
-| `Add booking screenshot` | `Add bookings screenshot` |
-
-| Admin Dashboard        |
-| ---------------------- |
-| `Add admin screenshot` |
-
----
-
 ## 🔁 TDD Workflow & Git History
 
 The project follows the Red-Green-Refactor development cycle.
@@ -528,8 +508,3 @@ For the detailed TDD workflow and commit plan, see:
 - Build a responsive frontend using React and Tailwind CSS.
 - Validate functionality through automated testing.
 
----
-
-\<p align="center">   \<strong>🎟️ Stubly — Discover Events. Book Tickets. Enjoy Experiences.\</strong> \</p>
-
-\<p align="center">   Built with ❤️ using Python, FastAPI, React, and SQLite. \</p>
