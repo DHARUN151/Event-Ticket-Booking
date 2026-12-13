@@ -1,0 +1,26 @@
+...................................................                      [100%]
+../../../../tmp/venv/lib/python3.12/site-packages/starlette/testclient.py:40
+---------- coverage: platform linux, python 3.12.3-final-0 -----------
+Name                              Stmts   Miss  Cover   Missing
+---------------------------------------------------------------
+app/__init__.py                       0      0   100%
+app/clock.py                          3      0   100%
+app/config.py                         8      0   100%
+app/database.py                      14      4    71%   21-25
+app/deps.py                          19      1    95%   22
+app/errors.py                        15      0   100%
+app/main.py                          23      3    87%   16-17, 42
+app/models.py                        49      0   100%
+app/routers/__init__.py               0      0   100%
+app/routers/auth.py                  13      0   100%
+app/routers/bookings.py              14      0   100%
+app/routers/events.py                34      0   100%
+app/schemas.py                       69      0   100%
+app/security.py                      19      0   100%
+app/seed.py                          25     25     0%   2-42
+app/services/__init__.py              0      0   100%
+app/services/auth_service.py         19      0   100%
+app/services/booking_service.py      44      2    95%   48-49
+app/services/event_service.py        94      4    96%   62-64, 80
+---------------------------------------------------------------
+TOTAL                               462     39    92%

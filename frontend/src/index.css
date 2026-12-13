@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-mist font-body text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-stage; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-bold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-stage text-white hover:bg-ink; }
+  .btn-spot { @apply btn bg-spot text-ink hover:brightness-95; }
+  .btn-ghost { @apply btn border border-ink/20 bg-white text-ink hover:border-ink; }
+  .btn-danger { @apply btn bg-white text-red-700 border border-red-200 hover:bg-red-50; }
+  .field { @apply w-full rounded-lg border border-ink/20 bg-white px-3 py-2 text-sm placeholder:text-sold; }
+  .label { @apply mb-1 block text-sm font-medium; }
+
+  /* Ticket card: a perforated divider with notches punched into both sides. */
+  .ticket { position: relative; @apply rounded-2xl bg-white shadow-sm; }
+  .stub-notch-l, .stub-notch-r {
+    position: absolute; width: 22px; height: 22px; border-radius: 9999px;
+    @apply bg-mist;
+  }
+  .stub-notch-l { left: -11px; }
+  .stub-notch-r { right: -11px; }
+  .perforation { background-image: linear-gradient(to right, #16213e33 50%, transparent 50%); background-size: 12px 2px; height: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
