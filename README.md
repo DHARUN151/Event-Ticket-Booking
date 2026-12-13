@@ -1,20 +1,5 @@
 # 🎟️ Stubly – Event Ticket Booking System
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11+-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-18-61DAFB?logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TDD-Test%20Driven%20Development-brightgreen](https://img.shields.io/badge/TDD-Test%20Driven%20Development-brightgreen)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tests-51%20Passed-success](https://img.shields.io/badge/Tests-51%20Passed-success)" />
-\</p>
-
-\<p align="center">   \<strong>A full-stack event ticket booking application built for the Incubyte TDD Kata.\</strong> \</p>
-
-\<p align="center">   Search events, book tickets, manage reservations, and handle event administration through a modern web application. \</p>
-
----
-
 ## 📌 Overview
 
 **Stubly** is a full-stack event ticketing application developed as part of the Incubyte Test-Driven Development (TDD) kata.
